@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website profil Fridilan, siswa Rekayasa Perangkat Lunak.">
+    <title>Profil Digital - Fridilan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <main class="page-wrapper">
+        <article class="profile-card">
+
+            <header class="card-aside">
+
+                <button type="button" id="btnToggleTema" class="btn-tema">
+                    🌙 Mode Gelap
+                </button>
+
+                <div class="avatar-box">
+                    <img src="assets/hihu.jpeg"
+                         alt="Foto profil Fridilan"
+                         class="avatar-img">
+                </div>
+
+                <h1 class="student-name">Fridilan</h1>
+                <p class="student-role">Junior Web Developer</p>
+                <p class="student-school">SMKN Takeran - X RPL 1</p>
+
+                <button type="button" id="btnKontak" class="btn-contact">
+                    Kirim Pesan
+                </button>
+
+                <a class="github-profile"
+                   href="https://github.com/zenntella"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <span>GitHub Saya ↗</span>
+                </a>
+
+            </header>
+
+            <section class="card-content">
+
+                <section class="bio-section">
+                    <h2 class="section-heading">Tentang Saya</h2>
+                    <p class="bio-text">
+                        Saya adalah siswa kelas 10 jurusan Rekayasa
+                        Perangkat Lunak di SMKN Takeran.
+                        Saat ini saya sedang mempelajari HTML, CSS,
+                        JavaScript, dan pengembangan website.
+                    </p>
+                </section>
+
+                <section class="skills-section">
+                    <h2 class="section-heading">Keahlian & Kompetensi</h2>
+                    <p id="jumlah-skill" class="section-status">
+                        Memuat keahlian...
+                    </p>
+                    <ul id="daftar-skill" class="skill-matrix"></ul>
+                </section>
+
+                <section class="projects-section">
+                    <h2 class="section-heading">Proyek Saya</h2>
+                    <p id="status-proyek" class="section-status">
+                        Memuat proyek...
+                    </p>
+                    <div id="daftar-proyek" class="project-grid"></div>
+                </section>
+
+                <section class="github-section">
+                    <div class="github-header">
+                        <div>
+                            <h2 class="section-heading">
+                                GitHub Repositories
+                            </h2>
+                            <p class="section-status">
+                                Repository publik milik @zenntella
+                            </p>
+                        </div>
+
+                        <a href="https://github.com/zenntella"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="github-link">
+                            Lihat Profil ↗
+                        </a>
+                    </div>
+
+                    <p id="status-repo" class="section-status">
+                        Memuat repository GitHub...
+                    </p>
+
+                    <ul id="daftar-repo" class="repo-list"></ul>
+                </section>
+                
+                <section class="calculator-link-section">
+                    <h2 class="section-heading">Kakulator Nilai</h2>
+                    <p>Hitung nilai akhir dan predikat hasil belajar kamu.</p>
+
+                    <a href="kakulator.html" class="btn-kakulator">
+                    Buka Kalkulator Nilai →</a>
+                </section>
+
+
+            </section>
+        </article>
+    </main>
+
+    <div id="modalKontak"
+         class="modal-overlay"
+         aria-hidden="true"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="judulModal">
+
+        <div class="modal-box">
+            <h2 id="judulModal">Hubungi Saya</h2>
+
+            <p>
+                Jika ingin menghubungi saya, kirim email ke:
+                <a class="email-link"
+                   href="mailto:zenntella@gmail.com">
+                    zenntella@gmail.com
+                </a>
+            </p>
+
+            <button type="button"
+                    id="btnTutupModal"
+                    class="btn-tutup">
+                Tutup
+            </button>
+        </div>
+    </div>
+</body>
+</html>
